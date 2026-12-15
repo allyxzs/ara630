@@ -1,0 +1,9 @@
+{"conta": "Banco Aurora ••••1234", "banco": "Banco Aurora",
+ "lancamentos": [
+  {"id": "A3", "data": "2026-12-03", "descricao": "SUPERMERCADO BOM PRECO",
+   "valor": -486.35},
+  {"id": "A6", "data": "2026-12-13", "descricao": "INTERNET FIBRA",
+   "valor": -119.90},
+  {"id": "A7", "data": "2026-12-14", "descricao": "TARIFA PACOTE SERVICOS",
+   "valor": -24.90}
+ ]}
